@@ -9,9 +9,9 @@ A lightweight Spotify controller built with Python.
 - Global keyboard shortcuts
 
 ## Default Controls
-- Next: Ctrl + Alt + 5
-- Previous: Ctrl + Alt + 4
-- Pause/Resume: Ctrl + Alt + 6
+- Next: Ctrl + Alt + 3
+- Previous: Ctrl + Alt + 1
+- Pause/Resume: Ctrl + Alt + 2
 
 ## Installation
 
